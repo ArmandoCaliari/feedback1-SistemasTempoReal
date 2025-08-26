@@ -1,2 +1,4 @@
 # feedback1-SistemasTempoReal
-Feedback 1, 2 semestre 
+Turma: 5ECR
+Nome: Armando Caliari Silva
+RM: 86765
